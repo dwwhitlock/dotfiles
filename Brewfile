@@ -1,6 +1,6 @@
 # Homebrew dependencies for this dotfiles repo.
-# Install / update everything:   brew bundle --file=~/code/dotfiles/Brewfile
-# See what's missing:            brew bundle check --verbose --file=~/code/dotfiles/Brewfile
+# Install / update everything:   brew bundle --file=~/code/personal/dotfiles/Brewfile
+# See what's missing:            brew bundle check --verbose --file=~/code/personal/dotfiles/Brewfile
 #
 # Install order of preference (see CLAUDE.md): brew > apt > bun.
 

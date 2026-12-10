@@ -1,4 +1,4 @@
-# ~/.zshrc -> ~/code/dotfiles/.zshrc
+# ~/.zshrc -> ~/code/personal/dotfiles/.zshrc
 #
 # Key bindings and shortcuts are documented in HOTKEYS.md. Update it when
 # changing bindkeys, setopts, plugins or the fzf/zoxide setup.
@@ -6,7 +6,7 @@
 # ── Environment ──────────────────────────────────────────────────────────────
 export LANG=en_US.UTF-8
 export EDITOR=nvim
-export DOTFILES_ROOT="$HOME/code/dotfiles"
+export DOTFILES_ROOT="$HOME/code/personal/dotfiles"
 export PYENV_ROOT="$HOME/.pyenv"
 
 # Homebrew: Apple silicon or Linux (brew shellenv may already have set this)
