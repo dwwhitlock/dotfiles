@@ -10,6 +10,10 @@
       ]
     }
   },
+  "statusLine": {
+    "type": "command",
+    "command": "starship statusline claude-code"
+  },
   "hooks": {
     "SessionStart": [
       {
