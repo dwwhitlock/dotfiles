@@ -7,7 +7,7 @@ Shell, git and terminal config. Works on macOS and Linux shells; the iTerm2 part
 Steps marked **manual** can't be scripted.
 
 1. **Manual: install Homebrew** with the official installer from <https://brew.sh>, then follow the "Next steps" it prints, which add `brew shellenv` to `~/.zprofile`. On Linux, `setup/apt_install` does both. `~/.zprofile` is left out of the repo on purpose; see `CLAUDE.md`.
-2. **Manual: clone this repo** to `~/code/dotfiles`. `.zshrc` expects that path.
+2. **Manual: clone this repo** to `~/code/personal/dotfiles`. `.zshrc` expects that path.
 3. **Install packages:** `setup/brew_install` (runs `brew bundle` on the `Brewfile`).
 4. **Link the dotfiles:** `setup/create_links` (`~/.zshrc`, `~/.gitconfig`, `~/.gitignore`, `~/.config/starship.toml`).
 5. **Configure gpg:** `setup/configure` points gpg-agent at `pinentry-mac`. Safe to re-run.
@@ -23,7 +23,7 @@ Steps marked **manual** can't be scripted.
 
 ## The `~/code` workspace
 
-Every repo I work on is cloned directly under `~/code`, this one included (`~/code/dotfiles`). `.zshrc`, `bin/zseed`, `bin/standup` and the Claude settings all assume that layout.
+Every repo I work on is cloned under `~/code`, grouped one level deep by owner (`~/code/<group>/<repo>`). My own repos, this one included, are in `~/code/personal` (`~/code/personal/dotfiles`). `.zshrc`, the launchd job and the Claude settings assume this repo's path; `bin/zseed` and `bin/standup` find repos up to three levels under `~/code`.
 
 `~/code` itself is not a repo. It holds a few files that let me, and agents working across repos, find their way around:
 

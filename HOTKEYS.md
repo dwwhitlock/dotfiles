@@ -77,7 +77,7 @@ with duplicates dropped.
 | `⌃T` | Fuzzy-pick files and paste their paths at the cursor | fzf |
 | `⌥C` | Fuzzy-pick a subdirectory and `cd` into it | fzf |
 | `**<Tab>` | fzf completion for the word before it, e.g. `vim src/**<Tab>`, `kill **<Tab>`, `ssh **<Tab>` | fzf |
-| `z <fragment>` | Jump to a frequently used directory (`z dot` → `~/code/dotfiles`) | zoxide |
+| `z <fragment>` | Jump to a frequently used directory (`z dot` → `~/code/personal/dotfiles`) | zoxide |
 | `zi <fragment>` | Same, but pick interactively with fzf | zoxide |
 | `<dir>` alone | Typing a directory name `cd`s into it (`AUTO_CD`), e.g. `..` | `.zshrc` |
 | `cd -<Tab>` | Pick from the directory stack; every `cd` is pushed (`AUTO_PUSHD`) | `.zshrc` |

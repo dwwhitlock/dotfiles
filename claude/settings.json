@@ -10,13 +10,17 @@
       ]
     }
   },
+  "statusLine": {
+    "type": "command",
+    "command": "starship statusline claude-code"
+  },
   "hooks": {
     "SessionStart": [
       {
         "hooks": [
           {
             "type": "command",
-            "command": "\"$HOME/code/dotfiles/bin/standup-session-summary\""
+            "command": "\"$HOME/code/personal/dotfiles/bin/standup-session-summary\""
           }
         ]
       }
